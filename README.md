@@ -1,6 +1,6 @@
 # Introduction to Bioinformatics
 
-My learning journey into bioinformatics, by Mohd Kamil.
+My learning journey into bioinformatics.
 
 ## Notes
 
